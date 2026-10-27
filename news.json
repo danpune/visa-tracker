@@ -1,6 +1,13 @@
 {
- "updated": "2026-10-09",
+ "updated": "2026-10-27",
  "items": [
+  {
+   "title": "Litigation-Related Update: Sileiri Doe Class Members May Request Reopening or Reconsideration of an Adverse Decision Without a Fee",
+   "url": "https://www.uscis.gov/newsroom/alerts/litigation-related-update-sileiri-doe-class-members-may-request-reopening-or-reconsideration-of-an",
+   "date": "2026-10-26",
+   "source": "USCIS alert",
+   "hit": true
+  },
   {
    "title": "USCIS Opens Asylum Office in Charlotte",
    "url": "https://www.uscis.gov/newsroom/alerts/uscis-opens-asylum-office-in-charlotte",
@@ -63,13 +70,6 @@
    "date": "2026-08-19",
    "source": "USCIS alert",
    "hit": true
-  },
-  {
-   "title": "USCIS Issues Guidance on Making Public Charge Inadmissibility Determination",
-   "url": "https://www.uscis.gov/newsroom/alerts/uscis-issues-guidance-on-making-public-charge-inadmissibility-determination",
-   "date": "2026-08-18",
-   "source": "USCIS alert",
-   "hit": false
   }
  ]
 }
