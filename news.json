@@ -1,6 +1,13 @@
 {
- "updated": "2026-10-27",
+ "updated": "2026-12-10",
  "items": [
+  {
+   "title": "USCIS Updated Guidance on Address Reporting Requirements",
+   "url": "https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements",
+   "date": "2026-12-09",
+   "source": "USCIS alert",
+   "hit": false
+  },
   {
    "title": "Litigation-Related Update: Sileiri Doe Class Members May Request Reopening or Reconsideration of an Adverse Decision Without a Fee",
    "url": "https://www.uscis.gov/newsroom/alerts/litigation-related-update-sileiri-doe-class-members-may-request-reopening-or-reconsideration-of-an",
@@ -63,13 +70,6 @@
    "date": "2026-08-28",
    "source": "USCIS alert",
    "hit": false
-  },
-  {
-   "title": "USCIS to Publish New Edition of Form I-485; Older Editions Will Be Rejected Starting Sept. 18",
-   "url": "https://www.uscis.gov/newsroom/alerts/uscis-to-publish-new-edition-of-form-i-485-older-editions-will-be-rejected-starting-sept-18",
-   "date": "2026-08-19",
-   "source": "USCIS alert",
-   "hit": true
   }
  ]
 }
