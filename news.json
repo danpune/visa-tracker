@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-16",
  "items": [
+  {
+   "title": "DHS Terminates Temporary Protected Status for Sudan",
+   "url": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan",
+   "date": "2026-12-16",
+   "source": "USCIS alert",
+   "hit": false
+  },
   {
    "title": "USCIS Updated Guidance on Address Reporting Requirements",
    "url": "https://www.uscis.gov/newsroom/alerts/uscis-updated-guidance-on-address-reporting-requirements",
@@ -61,13 +68,6 @@
    "title": "USCIS Opens New International Field Office in Ethiopia to Support Fraud Prevention",
    "url": "https://www.uscis.gov/newsroom/alerts/uscis-opens-new-international-field-office-in-ethiopia-to-support-fraud-prevention",
    "date": "2026-09-03",
-   "source": "USCIS alert",
-   "hit": false
-  },
-  {
-   "title": "Recent Court Order on Hold Policies",
-   "url": "https://www.uscis.gov/newsroom/alerts/recent-court-order-on-hold-policies",
-   "date": "2026-08-28",
    "source": "USCIS alert",
    "hit": false
   }
